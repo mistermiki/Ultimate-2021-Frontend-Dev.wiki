@@ -6,7 +6,12 @@
 
 
 # Calendar
-* 6-7.02.2012 - ?
-* 13-14.02.2012 - ?
-* 20-21.02.2012 - ?
+* 6-7.02.2012 - confirmed
+* 13-14.02.2012 - X
+* 20-21.02.2012 - X
 * 27-28.02.2012 - ?
+
+# Websites
+* https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer
+* https://material.io/
+* https://www.w3schools.com/css/default.asp
