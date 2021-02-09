@@ -15,3 +15,9 @@
 * https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer
 * https://material.io/
 * https://www.w3schools.com/css/default.asp
+
+#YouTube channels
+* Mozilla Layout Land https://www.youtube.com/channel/UC7TizprGknbDalbHplROtag
+* Design Course https://www.youtube.com/channel/UCVyRiMvfUNMA1UPlDPzG5Ow
+* Mozilla Developer https://www.youtube.com/MozillaDeveloper
+* Chrome Developers https://www.youtube.com/user/ChromeDevelopers
