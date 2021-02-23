@@ -6,10 +6,12 @@
 
 
 # Calendar
-* 6-7.02.2012 - confirmed
-* 13-14.02.2012 - X
-* 20-21.02.2012 - X
-* 27-28.02.2012 - ?
+* 06-07.02.2021 - confirmed
+* 13-14.02.2021 - X
+* 20-21.02.2021 - X
+* 27-28.02.2021 - confirmed
+* 06-07.03.2021 - X
+* 13-14.03.2021 - PL?
 
 # Websites
 * https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer
