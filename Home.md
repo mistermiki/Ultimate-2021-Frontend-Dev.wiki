@@ -4,15 +4,6 @@
 * CSS order by example (theory + practise) - author: Marcin
 * CSS `box-sizing` by examples
 
-
-# Calendar
-* 06-07.02.2021 - confirmed
-* 13-14.02.2021 - X
-* 20-21.02.2021 - X
-* 27-28.02.2021 - confirmed
-* 06-07.03.2021 - X
-* 13-14.03.2021 - PL?
-
 # Websites
 * https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer
 * https://material.io/
@@ -23,3 +14,11 @@
 * Design Course https://www.youtube.com/channel/UCVyRiMvfUNMA1UPlDPzG5Ow
 * Mozilla Developer https://www.youtube.com/MozillaDeveloper
 * Chrome Developers https://www.youtube.com/user/ChromeDevelopers
+
+# Calendar
+* 06-07.02.2021 - confirmed
+* 13-14.02.2021 - X
+* 20-21.02.2021 - X
+* 27-28.02.2021 - confirmed
+* 06-07.03.2021 - X
+* 13-14.03.2021 - PL?
