@@ -1,7 +1,7 @@
 # Topic suggestions
 * Przyciski. Design & code.
 * Formularze. Projekt, CSS, JS i dynamika. (idea: faktura).
-* Frameworki CSS (Bootstrap)
+* Frameworki CSS (Bootstrap). Responsive design.
 * Animacje CSS
 * Node.js (parcel, webpack, gulp, grunt)
 * React/Vue/Angular
