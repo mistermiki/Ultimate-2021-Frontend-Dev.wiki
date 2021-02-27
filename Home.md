@@ -1,6 +1,7 @@
 # Topic suggestions
 * Przyciski. Design & code.
 * Formularze. Projekt, CSS, JS i dynamika. (idea: faktura).
+* Animacje CSS
 * Node.js (parcel, webpack, gulp, grunt)
 * React/Vue/Angular
 * How browser render page and HTTP basics - author: Marcin
