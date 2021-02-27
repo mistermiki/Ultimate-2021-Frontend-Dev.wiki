@@ -2,6 +2,7 @@
 * Przyciski. Design & code.
 * Formularze. Projekt, CSS, JS i dynamika. (idea: faktura).
 * Node.js (parcel, webpack, gulp, grunt)
+* React/Vue/Angular
 * How browser render page and HTTP basics - author: Marcin
 * HTTP advanced - author: Marcin
 * CSS order by example (theory + practise) - author: Marcin
