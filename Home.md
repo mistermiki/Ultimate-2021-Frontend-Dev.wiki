@@ -1,4 +1,7 @@
 # Topic suggestions
+* Przyciski. Design & code.
+* Formularze. Projekt, CSS, JS i dynamika. (idea: faktura).
+* Node.js (parcel, webpack, gulp, grunt)
 * How browser render page and HTTP basics - author: Marcin
 * HTTP advanced - author: Marcin
 * CSS order by example (theory + practise) - author: Marcin
@@ -8,7 +11,7 @@
 * https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer
 * https://material.io/
 * https://www.w3schools.com/css/default.asp
-* https://www.nngroup.com/articles/  - UX research articles (Nielsen Norman group)
+* https://www.nngroup.com/articles/ - UX research articles (Nielsen Norman group)
 
 # YouTube channels
 * Mozilla Layout Land https://www.youtube.com/channel/UC7TizprGknbDalbHplROtag
