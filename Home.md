@@ -4,7 +4,7 @@
 * Frameworki CSS (Bootstrap). Responsive design.
 * Animacje CSS
 * Node.js (parcel, webpack, gulp, grunt)
-* React/Vue/Angular
+* React/Vue/Angular/Redux
 * How browser render page and HTTP basics - author: Marcin
 * HTTP advanced - author: Marcin
 * CSS order by example (theory + practise) - author: Marcin
