@@ -2,6 +2,7 @@
 * Przyciski. Design & code.
 * Formularze. Projekt, CSS, JS i dynamika. (idea: faktura).
 * Frameworki CSS (Bootstrap). Responsive design.
+* Jamstack Gatsby https://jamstack.org/generators/gatsby/
 * Animacje CSS
 * Node.js (parcel, webpack, gulp, grunt)
 * React/Vue/Angular/Redux
