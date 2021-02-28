@@ -7,8 +7,8 @@
 * React/Vue/Angular/Redux
 * How browser render page and HTTP basics - author: Marcin
 * HTTP advanced - author: Marcin
-* CSS order by example (theory + practise) - author: Marcin (DONE)
-* CSS `box-sizing` by examples (DONE)
+* (DONE) CSS order by example (theory + practise) - author: Marcin 
+* (DONE) CSS `box-sizing` by examples 
 
 # Websites
 * https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer
