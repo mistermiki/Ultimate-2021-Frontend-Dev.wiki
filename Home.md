@@ -1,4 +1,6 @@
 # Topic suggestions
+* what is done before and after the party, i.e. after and before
+* sexu... css positions and layers
 * Przyciski. Design & code.
 * Formularze. Projekt, CSS, JS i dynamika. (idea: faktura).
 * Frameworki CSS (Bootstrap). Responsive design.
