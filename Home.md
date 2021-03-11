@@ -17,6 +17,7 @@
 * https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer
 * https://material.io/
 * https://www.w3schools.com/css/default.asp
+* https://9elements.com/css-rule-order/
 * https://www.nngroup.com/articles/ - UX research articles (Nielsen Norman group)
 
 # YouTube channels
@@ -31,4 +32,6 @@
 * 20-21.02.2021 - X
 * 27-28.02.2021 - confirmed
 * 06-07.03.2021 - X
-* 13-14.03.2021 - PL?
+* 13-14.03.2021 - X
+* 20-21.03.2021 - PL
+* 27-28.03.2021 - PL?
